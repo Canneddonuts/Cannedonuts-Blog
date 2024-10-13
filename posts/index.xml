@@ -6,8 +6,15 @@
     <description>Recent content in Posts on The Cannedonuts blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Oct 2024 18:27:18 -0400</lastBuildDate>
+    <lastBuildDate>Sun, 13 Oct 2024 18:07:37 -0400</lastBuildDate>
     <atom:link href="https://example.org/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Swept Aabb Progress</title>
+      <link>https://example.org/posts/swept-aabb-progress/</link>
+      <pubDate>Sun, 13 Oct 2024 18:07:37 -0400</pubDate>
+      <guid>https://example.org/posts/swept-aabb-progress/</guid>
+      <description>&lt;h2 id=&#34;work-on-ze-algore&#34;&gt;Work On Ze Algo(re)&lt;/h2&gt;&#xA;&lt;p&gt;I am following &lt;a href=&#34;https://www.youtube.com/watch?v=8JJ-4JgR7Dg&#34;&gt;this&lt;/a&gt; guide on writing a swept aabb collision system made by &lt;a href=&#34;https://github.com/OneLoneCoder&#34;&gt;Javidx9&lt;/a&gt;.&#xA;I am currently working on the RayVsRect function, which checks an intersection with a ray vector and a rectangle.&#xA;I have the projected contact point vector working fine, but the contact normal vector is a different story.&#xA;As of right now that function is only half functional but at least it&amp;rsquo;s more than I had before.&#xA;I am very new to ray casts and vector math so this is pretty fun. &lt;a href=&#34;https://codeberg.org/forestfire0ne/SweptAABB/&#34;&gt;Here&lt;/a&gt; is the repo and here is what the program displays so far. &lt;img src=&#34;.././sweptaabbprogress.png&#34; alt=&#34;bad progress&#34;&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Muh Saturday</title>
       <link>https://example.org/posts/muh-saturday/</link>
