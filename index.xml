@@ -6,8 +6,15 @@
     <description>Recent content on The Cannedonuts blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Oct 2024 16:21:58 -0400</lastBuildDate>
+    <lastBuildDate>Sat, 12 Oct 2024 18:27:18 -0400</lastBuildDate>
     <atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Muh Saturday</title>
+      <link>https://example.org/posts/muh-saturday/</link>
+      <pubDate>Sat, 12 Oct 2024 18:27:18 -0400</pubDate>
+      <guid>https://example.org/posts/muh-saturday/</guid>
+      <description>&lt;h2 id=&#34;first-saturday-with-a-blog&#34;&gt;First Saturday With a Blog&lt;/h2&gt;&#xA;&lt;p&gt;I feel that tend I spend the weekdays filling my head with things to do during the weekend.&#xA;Yet once the Saturday hits it flies by like a yuppie in his new car, and I am left with only half of what I wanted done.&#xA;This weekend however is going quite nicely.&#xA;Here are the things I did today.&lt;/p&gt;&#xA;&lt;h2 id=&#34;swept-aabb-progress&#34;&gt;Swept AABB progress&lt;/h2&gt;&#xA;&lt;p&gt;I started this &lt;a href=&#34;https://codeberg.org/forestfire0ne/SweptAABB/&#34;&gt;repo&lt;/a&gt; for me to focus on implementing just the algorithm and nothing else. Which makes it way easier to debug in a codebase than to debug both the algorithm and the game&amp;rsquo;s code.&#xA;I didn&amp;rsquo;t quite get to the meat and potatos of the algorithm yet but what I have should be an okay starting point.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>October Plans</title>
       <link>https://example.org/posts/october-plans/</link>
