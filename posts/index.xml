@@ -6,8 +6,15 @@
     <description>Recent content in Posts on The Cannedonuts blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Oct 2024 19:51:08 -0400</lastBuildDate>
+    <lastBuildDate>Sun, 20 Oct 2024 19:23:03 -0400</lastBuildDate>
     <atom:link href="https://example.org/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Poth on Programming Hitboxes in C</title>
+      <link>https://example.org/posts/poth-on-programming-hitboxes-in-c/</link>
+      <pubDate>Sun, 20 Oct 2024 19:23:03 -0400</pubDate>
+      <guid>https://example.org/posts/poth-on-programming-hitboxes-in-c/</guid>
+      <description>&lt;h2 id=&#34;sunday-woooooork-woooooooooo&#34;&gt;Sunday WOOOOOORK WOOOOOOOOOO!!!!&lt;/h2&gt;&#xA;&lt;p&gt;I ported &lt;a href=&#34;https://pothonprogramming.github.io/content/hitbox/hitbox.html&#34;&gt;this&lt;/a&gt; simple and clean collision algorithm to C using raylib.&#xA;All credit goes to &lt;a href=&#34;https://github.com/pothonprogramming&#34;&gt;Frank Poth&lt;/a&gt; from Poth on programming for this cool solution for collision.&#xA;&lt;a href=&#34;https://codeberg.org/forestfire0ne/pop-hitboxes-c&#34;&gt;Here&lt;/a&gt; is the repo for it.&#xA;Check out this sick screenshot.&lt;img src=&#34;.././pothc.png&#34; alt=&#34;alt&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;ze-caveats&#34;&gt;Ze caveats&lt;/h2&gt;&#xA;&lt;p&gt;Now, despite this being a nice clean solution, it’s not without its drawbacks. The biggest one being that if the player gets the right sub-pixel, they can phase through platforms. However, that can be mitigated with better level design and I don’t foresee this being that big of an issue. Here’s hoping I don’t have to eat my words on that.&#xA;Thanks for reading, Have a great week!&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Unix Cat in C</title>
       <link>https://example.org/posts/unix-cat-in-c/</link>

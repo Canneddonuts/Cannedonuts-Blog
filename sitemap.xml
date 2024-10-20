@@ -3,7 +3,10 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://example.org/posts/</loc>
-    <lastmod>2024-10-16T19:51:08-04:00</lastmod>
+    <lastmod>2024-10-20T19:23:03-04:00</lastmod>
+  </url><url>
+    <loc>https://example.org/posts/poth-on-programming-hitboxes-in-c/</loc>
+    <lastmod>2024-10-20T19:23:03-04:00</lastmod>
   </url><url>
     <loc>https://example.org/posts/unix-cat-in-c/</loc>
     <lastmod>2024-10-16T19:51:08-04:00</lastmod>
