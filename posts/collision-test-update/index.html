@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-us"><head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <meta name="description" content="Sunday Code Cleanings and such
+I added a jump buffer and on-screen debug info to the P.O.P. collision test today.
+I have to add this collision implementation into my older prototype, but there are 2 things that I feel will make this a bit of a challenge. The first thing is that this code is currently frame rate dependant, which means I&rsquo;ll have to add delta time calculations. The second thing is that I&rsquo;ll have to sift through the spaghetti that is the 2dplat codebase.
+I am not too worried about the physics timing because I tested the p.o.p. collision method with delta time and it works fine if the player&rsquo;s velocity is not too high.">  
+
+  <title>
+    
+      Collision Test Update
+    
+  </title>
+
+
+  <link rel="shortcut icon" type="image/x-icon" href="/" />
+  
+  
+  
+  <link rel="stylesheet" href="/css/main.8a161366bb8f3203688de28393bc1e45e0ca6d93abda7bc0a7d9c5af242ed2b612a982e924ec7d156cdaf1c15836372a43ccd4483bb019150a8c2e5d52fc0b4f.css" integrity="sha512-ihYTZruPMgNojeKDk7weReDKbZOr2nvAp9nFryQu0rYSqYLpJOx9FWza8cFYNjcqQ8zUSDuwGRUKjC5dUvwLTw==" />
+  
+</head>
+<body a="light">
+        <main class="page-content" aria-label="Content">
+            <div class="w">
+<a href="/">..</a>
+
+
+<article>
+    <p class="post-meta">
+        <time datetime="2024-10-27 19:02:02 -0400 EDT">
+            2024-10-27
+        </time>
+    </p>
+
+    <h1>Collision Test Update</h1>
+
+    
+
+    <h2 id="sunday-code-cleanings-and-such">Sunday Code Cleanings and such</h2>
+<p>I added a <a href="https://www.youtube.com/watch?v=RFix_Kg2Di0">jump buffer</a> and on-screen debug info to the <a href="https://codeberg.org/forestfire0ne/pop-hitboxes-c">P.O.P. collision test</a> today.
+I have to add this collision implementation into my older <a href="https://canneddonuts.github.io/pages/games/2dplat/2dplat.html">prototype</a>, but there are 2 things that I feel will make this a bit of a challenge. The first thing is that this code is currently <a href="https://www.youtube.com/watch?v=OmkAUzvwsDk">frame rate dependant</a>, which means I&rsquo;ll have to add delta time calculations. The second thing is that I&rsquo;ll have to sift through the spaghetti that is the <a href="https://github.com/canneddonuts/2dplat.git">2dplat codebase</a>.
+I am not too worried about the physics timing because I tested the p.o.p. collision method with delta time and it works fine if the player&rsquo;s velocity is not too high.</p>
+<h2 id="other-fun">Other fun</h2>
+<p>I have been looking into the <a href="http://www.intel4004.com/">Intel 4004</a> a lot this past week. There is this site called <a href="http://e4004.szyc.org/">e4004</a> made by Maciej Szyc, which has tons of resources for learning to program for the processer.
+Programming for the 4004 is super fun because its <a href="http://e4004.szyc.org/iset.html">instruction set</a> is unlike the other processers I write asm for, like RISC-V, ARM7 and AMD64. The most fun thing about the 4004 is the fact that its registers are only 4 bits long, and the way they got around this is by allowing you to treat a pair of two registers as one byte sized location using the FIM or Fetch Immediate instruction. Expect a blog post and code to be posted about this soon, until then, have a good one.</p>
+
+</article>
+
+            </div>
+        </main>
+    </body></html>

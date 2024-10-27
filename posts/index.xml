@@ -6,8 +6,15 @@
     <description>Recent content in Posts on The Cannedonuts blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Oct 2024 19:23:03 -0400</lastBuildDate>
+    <lastBuildDate>Sun, 27 Oct 2024 19:02:02 -0400</lastBuildDate>
     <atom:link href="https://example.org/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Collision Test Update</title>
+      <link>https://example.org/posts/collision-test-update/</link>
+      <pubDate>Sun, 27 Oct 2024 19:02:02 -0400</pubDate>
+      <guid>https://example.org/posts/collision-test-update/</guid>
+      <description>&lt;h2 id=&#34;sunday-code-cleanings-and-such&#34;&gt;Sunday Code Cleanings and such&lt;/h2&gt;&#xA;&lt;p&gt;I added a &lt;a href=&#34;https://www.youtube.com/watch?v=RFix_Kg2Di0&#34;&gt;jump buffer&lt;/a&gt; and on-screen debug info to the &lt;a href=&#34;https://codeberg.org/forestfire0ne/pop-hitboxes-c&#34;&gt;P.O.P. collision test&lt;/a&gt; today.&#xA;I have to add this collision implementation into my older &lt;a href=&#34;https://canneddonuts.github.io/pages/games/2dplat/2dplat.html&#34;&gt;prototype&lt;/a&gt;, but there are 2 things that I feel will make this a bit of a challenge. The first thing is that this code is currently &lt;a href=&#34;https://www.youtube.com/watch?v=OmkAUzvwsDk&#34;&gt;frame rate dependant&lt;/a&gt;, which means I&amp;rsquo;ll have to add delta time calculations. The second thing is that I&amp;rsquo;ll have to sift through the spaghetti that is the &lt;a href=&#34;https://github.com/canneddonuts/2dplat.git&#34;&gt;2dplat codebase&lt;/a&gt;.&#xA;I am not too worried about the physics timing because I tested the p.o.p. collision method with delta time and it works fine if the player&amp;rsquo;s velocity is not too high.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Poth on Programming Hitboxes in C</title>
       <link>https://example.org/posts/poth-on-programming-hitboxes-in-c/</link>
