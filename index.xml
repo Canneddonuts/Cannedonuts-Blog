@@ -6,8 +6,15 @@
     <description>Recent content on The Cannedonuts blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 03 Nov 2024 20:43:50 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 29 Nov 2024 19:36:52 -0500</lastBuildDate>
     <atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gradient Gravy</title>
+      <link>https://example.org/posts/gradient-gravy/</link>
+      <pubDate>Fri, 29 Nov 2024 19:36:52 -0500</pubDate>
+      <guid>https://example.org/posts/gradient-gravy/</guid>
+      <description>&lt;h2 id=&#34;black-friday-dealings&#34;&gt;Black Friday Dealings&lt;/h2&gt;&#xA;&lt;p&gt;You may have noticed a slight change in the design of my site and blog.&#xA;That&amp;rsquo;s right I added gradients via CSS. I have many ideas for my site but I think starting with a gradient is a good idea.&lt;/p&gt;&#xA;&lt;h2 id=&#34;where-have-i-been&#34;&gt;Where have I been?&lt;/h2&gt;&#xA;&lt;p&gt;I have been working on a couple of things. Most of which I did not find blog worthy.&#xA;I made funny scrolling text similar to what is found in many demoscene programs,&#xA;which you can find &lt;a href=&#34;https://codeberg.org/forestfire0ne/demoscenetextraylib&#34;&gt;here&lt;/a&gt;.&#xA;I have also been learning JavaScript for fun because I want to experiment with webdev.&#xA;It&amp;rsquo;s a nice break from systems programming.&#xA;Still, I love C but JavaScript has grown on me more than I thought it would.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hello November</title>
       <link>https://example.org/posts/hello-november/</link>
