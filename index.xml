@@ -6,8 +6,15 @@
     <description>Recent content on The Cannedonuts blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 29 Nov 2024 19:36:52 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 15 Dec 2024 19:41:36 -0500</lastBuildDate>
     <atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mid-December Already?</title>
+      <link>https://example.org/posts/mid-december-already/</link>
+      <pubDate>Sun, 15 Dec 2024 19:41:36 -0500</pubDate>
+      <guid>https://example.org/posts/mid-december-already/</guid>
+      <description>&lt;h2 id=&#34;fast-month-huh&#34;&gt;Fast Month Huh?&lt;/h2&gt;&#xA;&lt;p&gt;Every day since Thanksgiving has felt like a blur to me.&#xA;Not to say that I&amp;rsquo;ve been doing nothing.&#xA;Quite the opposite, in fact.&#xA;I have been working a lot on my bullethell game and it is coming along nicely.&#xA;To be honest, I did not expect to work this much on it, but I am enjoying it and i feel like I am progressing on it.&#xA;I still have a lot to do, like adding more enemy fire patterns, stages, music and maybe dialog&#xA;but I am focusing on a stage system using JSON for now.&#xA;This project is teaching me a lot of skills that are transferable to other aspects of software and game design.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Gradient Gravy</title>
       <link>https://example.org/posts/gradient-gravy/</link>
