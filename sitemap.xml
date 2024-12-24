@@ -2,10 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://example.org/posts/mid-december-already/</loc>
-    <lastmod>2024-12-15T19:41:36-05:00</lastmod>
+    <loc>https://example.org/posts/holiday-bullet-hell-update/</loc>
+    <lastmod>2024-12-24T18:19:38-05:00</lastmod>
   </url><url>
     <loc>https://example.org/posts/</loc>
+    <lastmod>2024-12-24T18:19:38-05:00</lastmod>
+  </url><url>
+    <loc>https://example.org/posts/mid-december-already/</loc>
     <lastmod>2024-12-15T19:41:36-05:00</lastmod>
   </url><url>
     <loc>https://example.org/posts/gradient-gravy/</loc>
