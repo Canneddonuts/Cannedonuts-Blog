@@ -6,8 +6,15 @@
     <description>Recent content on The Cannedonuts blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 24 Dec 2024 18:19:38 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 31 Dec 2024 18:20:04 -0500</lastBuildDate>
     <atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GOODBYE 2024</title>
+      <link>https://example.org/posts/goodbye-2024/</link>
+      <pubDate>Tue, 31 Dec 2024 18:20:04 -0500</pubDate>
+      <guid>https://example.org/posts/goodbye-2024/</guid>
+      <description>&lt;h2 id=&#34;2024-wrap-up&#34;&gt;2024 WRAP-UP&lt;/h2&gt;&#xA;&lt;p&gt;Due to the fact that I am sick, I will not be writing too much here other than what I did this year.&#xA;I worked on basic grid and tile systems for my games. Then I made some Conway&amp;rsquo;s Game Of Life implementations.&#xA;After that I made a breakout in C with raylib. Next I made this blog. Lastly, I made Lulzmaku(bullethell-js).&#xA;I am going to make a better blog post tomorrow. As for now, Have a good New Year.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Holiday Bullet-Hell Update</title>
       <link>https://example.org/posts/holiday-bullet-hell-update/</link>
