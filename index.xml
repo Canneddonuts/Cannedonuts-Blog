@@ -6,8 +6,15 @@
     <description>Recent content on The Cannedonuts blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 07 Jan 2025 20:23:58 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 12 May 2025 20:32:42 -0400</lastBuildDate>
     <atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>20 Balloons REMAKE on CDROM</title>
+      <link>https://example.org/posts/20-balloons-remake-on-cdrom/</link>
+      <pubDate>Mon, 12 May 2025 20:32:42 -0400</pubDate>
+      <guid>https://example.org/posts/20-balloons-remake-on-cdrom/</guid>
+      <description>&lt;h2 id=&#34;its-been-a-while&#34;&gt;It&amp;rsquo;s been a while&lt;/h2&gt;&#xA;&lt;p&gt;Apologies for the lack of posts these past months.&#xA;I&amp;rsquo;ve been so wrapped up in small projects that always felt too small to write about.&#xA;Then right when I had a project that felt blog-worthy, I got super sick THREE TIMES!!!&#xA;Enough of the excuses and apologetics here&amp;rsquo;s my latest work.&lt;/p&gt;&#xA;&lt;h2 id=&#34;20-balloons-in-20-seconds-remake-2025&#34;&gt;20 Balloons in 20 seconds REMAKE 2025&lt;/h2&gt;&#xA;&lt;p&gt;That&amp;rsquo;s right, I just remade my most popular(if you count the three school friends that said it was good) game I ever made(for now&amp;hellip;).&#xA;I started the remake in late March while learning SDL 1.2.&#xA;&amp;ldquo;SDL 1.2!!!??&amp;rdquo;, I hear some say. Yes, I used SDL 1.2 for its uniquly quirky yet portable software renderer.&#xA;The remake is fairly barebones so far. Hell, I didn&amp;rsquo;t even bother to add more than ONE sprite.&#xA;Nevertheless, enjoy these screenshots.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>HELLO 2025</title>
       <link>https://example.org/posts/hello-2025/</link>
