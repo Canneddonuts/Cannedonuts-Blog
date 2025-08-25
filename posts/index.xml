@@ -6,8 +6,15 @@
     <description>Recent content in Posts on The Cannedonuts blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 11 Aug 2025 14:05:51 -0400</lastBuildDate>
+    <lastBuildDate>Mon, 25 Aug 2025 17:21:04 -0400</lastBuildDate>
     <atom:link href="https://example.org/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Small TilePlat Updates</title>
+      <link>https://example.org/posts/small-tileplat-updates/</link>
+      <pubDate>Mon, 25 Aug 2025 17:21:04 -0400</pubDate>
+      <guid>https://example.org/posts/small-tileplat-updates/</guid>
+      <description>&lt;h2 id=&#34;hello-again&#34;&gt;Hello again&lt;/h2&gt;&#xA;&lt;p&gt;I&amp;rsquo;ve just got a new device that should make development way easier.&#xA;It&amp;rsquo;s an old 2018 Chromebook. Now you may be saying &amp;ldquo;Ew, a Chromebook&amp;rdquo;&#xA;and I&amp;rsquo;d normally agree if it wasn&amp;rsquo;t for how dirt cheap and lightweight these things are.&#xA;Its small size and quickness to boot up is what makes it an awesome pickup and program device.&#xA;Not to say that it&amp;rsquo;s for everybody,&#xA;trust me it&amp;rsquo;s not, but the lack of massive storage&#xA;and ram forces me to work and not waste time.&#xA;Don&amp;rsquo;t get me wrong, I am NOT shilling Google.&#xA;In fact, I&amp;rsquo;d say use a used EOL Chromebook if you can.&#xA;Point of this silly tangent is to show that anything can be used to make software and games&#xA;and that the more limited a device is, the better it can be at helping you focus.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NEW SITE DESIGN</title>
       <link>https://example.org/posts/new-site-design/</link>
